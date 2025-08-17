@@ -1,0 +1,14 @@
+C:\Users\agi13\Desktop\ソフト\FortniteStarter\FortniteStarter\bin\Debug\net8.0\FortniteStarter.exe
+C:\Users\agi13\Desktop\ソフト\FortniteStarter\FortniteStarter\bin\Debug\net8.0\FortniteStarter.deps.json
+C:\Users\agi13\Desktop\ソフト\FortniteStarter\FortniteStarter\bin\Debug\net8.0\FortniteStarter.runtimeconfig.json
+C:\Users\agi13\Desktop\ソフト\FortniteStarter\FortniteStarter\bin\Debug\net8.0\FortniteStarter.dll
+C:\Users\agi13\Desktop\ソフト\FortniteStarter\FortniteStarter\bin\Debug\net8.0\FortniteStarter.pdb
+C:\Users\agi13\Desktop\ソフト\FortniteStarter\FortniteStarter\obj\Debug\net8.0\FortniteStarter.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\agi13\Desktop\ソフト\FortniteStarter\FortniteStarter\obj\Debug\net8.0\FortniteStarter.AssemblyInfoInputs.cache
+C:\Users\agi13\Desktop\ソフト\FortniteStarter\FortniteStarter\obj\Debug\net8.0\FortniteStarter.AssemblyInfo.cs
+C:\Users\agi13\Desktop\ソフト\FortniteStarter\FortniteStarter\obj\Debug\net8.0\FortniteStarter.csproj.CoreCompileInputs.cache
+C:\Users\agi13\Desktop\ソフト\FortniteStarter\FortniteStarter\obj\Debug\net8.0\FortniteStarter.dll
+C:\Users\agi13\Desktop\ソフト\FortniteStarter\FortniteStarter\obj\Debug\net8.0\refint\FortniteStarter.dll
+C:\Users\agi13\Desktop\ソフト\FortniteStarter\FortniteStarter\obj\Debug\net8.0\FortniteStarter.pdb
+C:\Users\agi13\Desktop\ソフト\FortniteStarter\FortniteStarter\obj\Debug\net8.0\FortniteStarter.genruntimeconfig.cache
+C:\Users\agi13\Desktop\ソフト\FortniteStarter\FortniteStarter\obj\Debug\net8.0\ref\FortniteStarter.dll
